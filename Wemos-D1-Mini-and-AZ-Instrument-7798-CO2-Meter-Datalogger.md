@@ -31,7 +31,7 @@ Make a small right-angle bracket for mounting the Wemos D1 Mini to the meter boa
 ### Tasmota Configuration
 
 In the Configuration -> Configure Module page, select the following for Wemos D1 Mini:
-1. **Module Type:** 18 Generic
+1. **Module Type:** Generic (18)
 2. **TX GPIO1 Serial Out:** AZ Tx (117)
 3. **RX GPIO3 Serial In:** AX Rx (118)
 
