@@ -7,7 +7,7 @@ The CO2 meter is already provided with a PC interface in the form of a logic-lev
 
 ### Connecting the AZ7798 to a Wemos D1 Mini
 
-The Wemos D1 mini is fitted inside the meter enclosure. This requires the enclosure to be opened. There are four screws. Two of the screws are hidden behind the type label. Use the tip of a small knife to cut holes in the label.
+The Wemos D1 Mini is fitted inside the meter enclosure. This requires the enclosure to be opened. There are four screws. Two of the screws are hidden behind the type label. Use the tip of a small knife to cut holes in the label.
 
 <img src="https://raw.githubusercontent.com/wiki/adebeun/Sonoff-Tasmota/az7798-screws.jpg" align=right width=240>
 
