@@ -3,17 +3,17 @@
 
 The AZ7798 CO2 Meter/Datalogger appears to be made by [AZ Instrument](https://www.az-instrument.com.tw), but other branded versions also exist.
 
-The CO2 meter is already provided with a PC interface in the form of a logic-level (3V3) serial port, through a 2.5mm stereo jack on the back. The Wemos D1 Mini is connected to this serial port instead and the PC interface is no longer available.
+The CO2 meter is already provided with a PC interface in the form of a logic-level (3V3) serial port, accessible through a 2.5mm stereo jack on the back. The Wemos D1 Mini is connected to this serial port instead, and the PC interface is no longer available.
 
 ### Connecting the AZ7798 to a Wemos D1 mini
 
-The Wemos D1 mini is fitted inside the meter enclosure. This requires the enclosure to be opened. There are four screws. Two of the screws are hidden behind the type label. Use the point of a small knife to cut holes in the label.
+The Wemos D1 mini is fitted inside the meter enclosure. This requires the enclosure to be opened. There are four screws. Two of the screws are hidden behind the type label. Use the tip of a small knife to cut holes in the label.
 
 <img src="https://raw.githubusercontent.com/wiki/adebeun/Sonoff-Tasmota/az7798-screws.jpg" align=right width=240>
 
-There are also two clips at the top of the enclosure. To release those, gently pry apart the bottom of the enclosure a little. The grey band between the two halves can now be lifted up and expose the clips near the top. A push with a flat-blade screwdriver will then release the clip.
+There are also two clips at the top of the enclosure. To release those, gently pry apart the bottom of the enclosure a small amount. The grey band between the two halves can now be lifted up and pushed aside a little and expose the clips near the top. A push with a flat-blade screwdriver will then release the clips.
 
-Once the enclosure is opened, disconnect the two serial port wires from the socket on the back panel. The black wire (0V) can remain connected. Connect these two wires to TX and RX of the Wemos D1 Mini.
+Once the enclosure is opened, disconnect the two serial port wires from the socket on the back panel. The black wire (0V) can remain connected. Now connect these two wires to TX and RX of the Wemos D1 Mini.
 
 | Wemos D1 Mini  | AZ7798 |
 |---|---|
@@ -29,6 +29,7 @@ The power supply for the Wemos D1 Mini is taken directly from the power supply f
 Make a small right-angle bracket for mounting the Wemos D1 Mini to the meter board. Use double-sided tape to hold everything together.
 
 ### Tasmota Configuration
+
 In the Configuration -> Configure Module page, select the following for Wemos D1 Mini:
 1. **Module Type:** 18 Generic
 2. **TX GPIO1 Serial Out:** AZ Tx (117)
