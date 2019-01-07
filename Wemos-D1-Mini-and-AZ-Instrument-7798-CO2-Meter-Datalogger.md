@@ -13,11 +13,12 @@ The Wemos D1 mini is fitted inside the meter enclosure. This requires the enclos
 
 Once the enclosure is opened, disconnect the two serial port wires from the socket on the back panel. The black wire (0V) can remain connected. Connect these two wires to TX and RX of the Wemos D1 Mini.
 
+<img src="https://raw.githubusercontent.com/wiki/adebeun/Sonoff-Tasmota/az7798-wiring.jpg" align=right width=480>
+
 | Wemos D1 Mini  | AZ7798 |
 |---|---|
 |TX   |wire with stripe|
 |RX   |wire without stripe|
 
 The power supply for the Wemos D1 Mini is taken directly from the power supply for the meter, which is a 5V external power supply. Connect two wires from the incoming power supply and connect to the Wemos D1 Mini 5V and G terminals.
-<img src="https://raw.githubusercontent.com/wiki/adebeun/Sonoff-Tasmota/az7798-wiring.jpg" align=right width=480>
 
