@@ -5,7 +5,7 @@ The AZ7798 CO2 Meter/Datalogger appears to be made by [AZ Instrument](https://ww
 
 The CO2 meter is already provided with a PC interface in the form of a logic-level (3V3) serial port, accessible through a 2.5mm stereo jack on the back. The Wemos D1 Mini is connected to this serial port instead, and the PC interface is no longer available.
 
-### Connecting the AZ7798 to a Wemos D1 mini
+### Connecting the AZ7798 to a Wemos D1 Mini
 
 The Wemos D1 mini is fitted inside the meter enclosure. This requires the enclosure to be opened. There are four screws. Two of the screws are hidden behind the type label. Use the tip of a small knife to cut holes in the label.
 
